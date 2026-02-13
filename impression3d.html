@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails Projet | Impression 3D & CAO</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="simple-nav">
+        <a href="index.html" class="btn-back">
+            <i class="fas fa-arrow-left"></i> <span>Retour</span>
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="project-hero"
+        style="background-image: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.95)), url('image/impression-header.jpg');">
+        <div class="hero-content">
+            <span class="tag">Maker / Ingénierie</span>
+            <h1>Impression <span class="highlight">3D & CAO</span></h1>
+            <p>De la conception numérique à la fabrication de pièces techniques.</p>
+        </div>
+    </header>
+
+    <main class="detail-content">
+
+        <!-- Section 1 : Introduction -->
+        <section class="info-section">
+            <div class="text-block">
+                <h2><i class="fas fa-tools"></i> Créer des solutions sur mesure</h2>
+                <p>L'impression 3D n'est pas qu'un loisir pour moi, c'est un outil de prototypage rapide. Elle me permet
+                    de concevoir des pièces qui n'existent pas dans le commerce pour optimiser mes autres projets
+                    informatiques.</p>
+            </div>
+        </section>
+
+        <!-- Section 2 : Mon Matériel & Logiciels -->
+        <h2 class="section-subtitle">Mon Setup de Fabrication</h2>
+        <section class="hardware-grid">
+            <div class="hw-card">
+                <i class="fas fa-cube"></i>
+                <h4>Imprimante</h4>
+                <p>Bambu Lab A1 mini</p>
+            </div>
+            <div class="hw-card">
+                <i class="fas fa-pen-ruler"></i>
+                <h4>CAO / Modeling</h4>
+                <p>Fusion 360 / Tinkercad / Blender</p>
+            </div>
+            <div class="hw-card">
+                <i class="fas fa-layer-group"></i>
+                <h4>Matériaux</h4>
+                <p>PLA, PETG, TPU</p>
+            </div>
+            <div class="hw-card">
+                <i class="fas fa-sliders-h"></i>
+                <h4>Slicing</h4>
+                <p>BanbuStudio</p>
+            </div>
+        </section>
+
+        <!-- Section 3 : Le Flux de Travail -->
+        <h2 class="section-subtitle">Mon Workflow</h2>
+        <section class="step-by-step">
+
+            <div class="step-item">
+                <div class="step-text">
+                    <h3>01. Modélisation 3D</h3>
+                    <p>Prise de mesures au pied à coulisse et conception de la pièce sur <strong>Tinkercad</strong>. Je
+                        me concentre sur les contraintes mécaniques et les tolérances d'assemblage.</p>
+                </div>
+                <div class="step-img">
+                    <img src="image/3d-cad.png" alt="Capture écran Fusion 360">
+                </div>
+            </div>
+
+            <div class="step-item reverse">
+                <div class="step-text">
+                    <h3>02. Tranchage (Slicing)</h3>
+                    <p>Optimisation des paramètres : hauteur de couche pour la précision, taux de remplissage pour la
+                        solidité, et placement des supports pour les surplombs complexes.</p>
+                </div>
+                <div class="step-img">
+                    <img src="image/3d-bambustudio.png" alt="Interface Slicer">
+                </div>
+            </div>
+
+            <div class="step-item">
+                <div class="step-text">
+                    <h3>03. Impression 3D</h3>
+                    <p>Impression de la pièce sur <strong>BambuLab A1 mini</strong>. Surveillance en temps réel et
+                        ajustement des paramètres si nécessaire.</p>
+                </div>
+                <div class="step-img">
+                    <img src="image/imprimante-bureau.jpg" alt="imprimante">
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Section 4 : Galerie de Réalisations -->
+        <h2 class="section-subtitle">Réalisations Marquantes</h2>
+        <div class="detail-grid">
+            <div class="media-gallery">
+                <div class="media-item">
+                    <img src="https://via.placeholder.com/600x400" alt="GridFinity">
+                    <p class="caption">Organisateur de tirroir via GridFinity</p>
+                </div>
+                <div class="media-item">
+                    <img src="https://via.placeholder.com/600x400" alt="Support enceinte">
+                    <p class="caption">Support d'enceinte au style moderne</p>
+                </div>
+            </div>
+            <div class="media-gallery">
+                <div class="media-item">
+                    <img src="image/support-hdd.jpg" alt="Support HDD">
+                    <p class="caption">Support pour HDD en PETG pour résister au température</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 5 : Conclusion -->
+        <section class="results-box">
+            <h2>Compétences transversales</h2>
+            <div class="results-grid">
+                <div class="res-item">
+                    <span class="res-val">CAO</span>
+                    <p>Design paramétrique</p>
+                </div>
+                <div class="res-item">
+                    <span class="res-val">Maintenance</span>
+                    <p>Calibration mécanique</p>
+                </div>
+                <div class="res-item">
+                    <span class="res-val">Matériaux</span>
+                    <p>Propriétés physiques</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2023 - Portfolio Impression 3D</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

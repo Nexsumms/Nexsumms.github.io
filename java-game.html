@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails Projet | Jeu Tour par Tour Java</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav>
+        <a href="index.html" class="back-btn"><i class="fas fa-arrow-left"></i> Retour à l'accueil</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="project-hero"
+        style="background-image: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95)), url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=1600');">
+        <div class="hero-content">
+            <span class="tag">Développement Logiciel</span>
+            <h1>RPG <span class="highlight">Tour par Tour</span></h1>
+            <p>Un jeu de combat stratégique développé entièrement en Java (POO).</p>
+        </div>
+    </header>
+
+    <main class="detail-content">
+
+        <!-- Section 1 : Introduction -->
+        <section class="info-section">
+            <div class="text-block">
+                <h2><i class="fas fa-gamepad"></i> Concept du jeu</h2>
+                <p>Ce projet consiste en un moteur de combat au tour par tour où le joueur affronte des ennemis générés
+                    aléatoirement. L'objectif était de mettre en pratique les concepts fondamentaux de la programmation
+                    orientée objet : héritage, encapsulation et polymorphisme.</p>
+            </div>
+        </section>
+
+        <!-- Section 2 : Stack Technique -->
+        <h2 class="section-subtitle">Architecture Technique</h2>
+        <section class="hardware-grid">
+            <div class="hw-card">
+                <i class="fab fa-java"></i>
+                <h4>Langage</h4>
+                <p>Java 17 (JDK)</p>
+            </div>
+            <div class="hw-card">
+                <i class="fas fa-project-diagram"></i>
+                <h4>Architecture</h4>
+                <p>POO (Classes, Héritage)</p>
+            </div>
+            <div class="hw-card">
+                <i class="fas fa-window-maximize"></i>
+                <h4>Interface</h4>
+                <p>Console</p>
+            </div>
+            <div class="hw-card">
+                <i class="fas fa-terminal"></i>
+                <h4>Outils</h4>
+                <p>Eclipse</p>
+            </div>
+        </section>
+
+        <!-- Section 3 : Développement et Logique -->
+        <h2 class="section-subtitle">Coulisses du développement</h2>
+        <section class="step-by-step">
+
+            <div class="step-item">
+                <div class="step-text">
+                    <h3>01. Structure des Classes</h3>
+                    <p>Création d'une classe parente <code>Entity</code> dont héritent <code>Player</code> et
+                        <code>Enemy</code>. Cela permet de centraliser la gestion des points de vie (HP), de l'attaque
+                        et de la défense.
+                    </p>
+                </div>
+                <div class="step-img">
+                    <img src="https://via.placeholder.com/600x350" alt="Diagramme de classes">
+                </div>
+            </div>
+
+            <div class="step-item reverse">
+                <div class="step-text">
+                    <h3>02. Système de Combat</h3>
+                    <p>Développement d'une boucle de jeu (Game Loop) qui gère l'alternance des tours. Utilisation
+                        d'algorithmes de calcul de dégâts incluant des chances de coups critiques et d'esquive.</p>
+                </div>
+                <div class="step-img">
+                    <!-- Optionnel : une capture d'écran du code ou de l'interface de combat -->
+                    <img src="https://via.placeholder.com/600x350" alt="Code source Java">
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Section 4 : Démonstration visuelle -->
+        <h2 class="section-subtitle">Aperçu du jeu</h2>
+        <div class="detail-grid">
+            <div class="media-gallery">
+                <div class="media-item">
+                    <img src="https://via.placeholder.com/600x400" alt="Menu du jeu">
+                    <p class="caption">Menu principal et sélection des personnages.</p>
+                </div>
+            </div>
+            <div class="media-gallery">
+                <div class="media-item">
+                    <div class="video-wrapper">
+                        <!-- Vidéo de gameplay -->
+                        <video controls>
+                            <source src="demo-gameplay.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <p class="caption">Vidéo de démonstration : Combat contre un boss.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section 5 : Résultats & Statistiques -->
+        <section class="results-box">
+            <h2>Chiffres clés du projet</h2>
+            <div class="results-grid">
+                <div class="res-item">
+                    <span class="res-val">+1500</span>
+                    <p>Lignes de code</p>
+                </div>
+                <div class="res-item">
+                    <span class="res-val">100%</span>
+                    <p>Fait main (No Engine)</p>
+                </div>
+                <div class="res-item">
+                    <span class="res-val">10+</span>
+                    <p>Types d'ennemis</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <a href="https://github.com/MOREAUB3il" class="btn"><i class="fab fa-github"></i> Voir le code source</a>
+        <p>© 2023 - Portfolio Développement Java</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails Projet | Construction PC Workstation</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="simple-nav">
+        <a href="index.html" class="btn-back">
+            <i class="fas fa-arrow-left"></i> <span>Retour</span>
+        </a>
+    </nav>  
+
+    <!-- Header avec l'image Unsplash testée -->
+    <header class="project-hero"
+        style="background-image: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.9)), url('image/pc-header.jpeg');">
+        <div class="hero-content">
+            <span class="tag">Hardware & Performance</span>
+            <h1>Construction <span class="highlight">PC High-End</span></h1>
+            <p>Conception d'une machine de calcul optimisée pour le rendu et le jeu.</p>
+        </div>
+    </header>
+
+    <main class="detail-content">
+
+        <!-- Section 1 : Introduction -->
+        <section class="info-section">
+            <div class="text-block">
+                <h2><i class="fas fa-microchip"></i> Le Concept</h2>
+                <p>L'objectif de ce projet était de monter une station de travail capable de gérer des tâches lourdes
+                    (compilation, rendu 3D, virtualisation) tout en maintenant des températures basses et un silence de
+                    fonctionnement optimal. Chaque composant a été sélectionné pour son rapport performance/prix et sa
+                    fiabilité.</p>
+            </div>
+        </section>
+
+        <!-- Section 2 : Spécifications Techniques (Grille comme le NAS) -->
+        <h2 class="section-subtitle">Configuration Matérielle</h2>
+        <section class="hardware-grid">
+            <div class="hw-card">
+                <i class="fas fa-microchip"></i>
+                <h4>Processeur (CPU)</h4>
+                <p>AMD Ryzen 9 9800X3D</p>
+            </div>
+            <div class="hw-card">
+                <i class="fas fa-vr-cardboard"></i>
+                <h4>Graphismes (GPU)</h4>
+                <p>NVIDIA RTX 5080</p>
+            </div>
+            <div class="hw-card">
+                <i class="fas fa-memory"></i>
+                <h4>Mémoire RAM</h4>
+                <p>64 Go DDR5 6000MHz</p>
+            </div>
+            <div class="hw-card">
+                <i class="fas fa-wind"></i>
+                <h4>Cooling</h4>
+                <p>Watercooling AIO 360mm</p>
+            </div>
+        </section>
+
+        <!-- Section 3 : Étapes de réalisation -->
+        <h2 class="section-subtitle">Processus d'Assemblage</h2>
+        <section class="step-by-step">
+
+            <!-- Étape 1 -->
+            <div class="step-item">
+                <div class="step-text">
+                    <h3>01. Cable Management & Airflow</h3>
+                    <p>Organisation minutieuse des câbles à l'arrière du boîtier pour libérer le flux d'air à l'avant.
+                        Configuration de la pression positive (3 entrées, 2 sorties) pour limiter l'accumulation de
+                        poussière.</p>
+                </div>
+                <div class="step-img">
+                    <img src="image/pc-ss-GPU.jpg" alt="Installation composants et cable management">
+                </div>
+            </div>
+
+            <!-- Étape 2 -->
+            <div class="step-item reverse">
+                <div class="step-text">
+                    <h3>02. Installation du GPU</h3>
+                    <p>Installation du GPU dans le boîtier, avec une configuration optimale pour la ventilation.</p>
+                </div>
+                <div class="step-img">
+                    <img src="image/pc-avc-GPU.jpg" alt="installation GPU">
+                </div>
+            </div>
+            
+            <!-- Étape 3 -->
+            <div class="step-item">
+                <div class="step-text">
+                    <h3>03. Optimisation BIOS & OS</h3>
+                    <p>Activation du profil XMP/EXPO, mise à jour du firmware BIOS et réglage des courbes de
+                        ventilation. Installation d'un OS propre avec gestion rigoureuse des pilotes système.</p>
+                </div>
+                <div class="step-img">
+                    <div class="video-wrapper">
+                        <!-- Vidéo du premier boot ou test -->
+                        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" frameborder="0"
+                            allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4 : Benchmarks & Résultats (Preuve de compétence) -->
+        <section class="results-box">
+            <h2>Performances & Stabilité</h2>
+            <div class="results-grid">
+                <div class="res-item">
+                    <span class="res-val">72°C</span>
+                    <p>Temp. Max en pleine charge</p>
+                </div>
+                <div class="res-item">
+                    <span class="res-val">9833</span>
+                    <p>Score Furmark 4k</p>
+                </div>
+                <div class="res-item">
+                    <span class="res-val">
+                        < 12s</span>
+                            <p>Temps de boot Windows 11</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2023 - Mon Portfolio Tech</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

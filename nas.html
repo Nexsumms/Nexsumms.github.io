@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Détails Projet | NAS Domestique</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="simple-nav">
+        <a href="index.html" class="btn-back">
+            <i class="fas fa-arrow-left"></i> <span>Retour</span>
+        </a>
+    </nav> 
+    
+    <!-- Header du projet -->
+    <header class="project-hero nas-bg"
+        style="background-image: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95)), url('image/nas-header.jpg');">
+        <div class="hero-content">
+            <span class="tag">Réseau & Stockage</span>
+            <h1>Mise en place d'un <span class="highlight">NAS Cloud Privé</span></h1>
+            <p>Serveur de stockage centralisé, sécurisé et accessible à distance.</p>
+        </div>
+    </header>
+
+    <main class="detail-content">
+
+        <!-- Section 1 : Introduction & Objectifs -->
+        <section class="info-section">
+            <div class="text-block">
+                <h2><i class="fas fa-bullseye"></i> Objectifs du projet</h2>
+                <p>L'idée était de remplacer les services de Cloud payants (Google Drive, iCloud) par une solution
+                    locale auto-hébergée pour garantir la confidentialité des données et augmenter la capacité de
+                    stockage sans abonnement.</p>
+            </div>
+        </section>
+
+        <!-- Section 2 : Le Hardware (Grille de composants) -->
+        <section class="hardware-grid">
+            <div class="hw-card">
+                <i class="fas fa-microchip"></i>
+                <h4>CPU / Carte Mère</h4>
+                <p>AMD ryzen 5 2400G / ASRock B450M Pro4 </p>
+            </div>
+            <div class="hw-card">
+                <i class="fas fa-hdd"></i>
+                <h4>Stockage</h4>
+                <p>4x 2To Western Digital Red (RAID 5)</p>
+            </div>
+            <div class="hw-card">
+                <i class="fas fa-memory"></i>
+                <h4>Mémoire RAM</h4>
+                <p>24Go DDR4 ECC</p>
+            </div>
+            <div class="hw-card">
+                <i class="fas fa-ethernet"></i>
+                <h4>Réseau</h4>
+                <p>1 ports 2.5 GbE</p>
+            </div>
+        </section>
+
+        <!-- Section 3 : Galerie Photo & Étapes -->
+        <section class="step-by-step">
+            <h2 class="section-subtitle">Processus de construction</h2>
+
+            <!-- Étape 1 -->
+            <div class="step-item">
+                <div class="step-text">
+                    <h3>01. Assemblage Physique</h3>
+                    <p>Montage des disques durs dans les baies extractibles. Installation de l'OS sur un petit SSD dédié
+                        pour séparer le système des données.</p>
+                </div>
+                <div class="step-img">
+                    <img src="image/nas-interieur.jpg" alt="Montage physique">
+                </div>
+            </div>
+
+            <!-- Étape 2 -->
+            <div class="step-item reverse">
+                <div class="step-text">
+                    <h3>02. Configuration du RAID</h3>
+                    <p>Utilisation du système de fichiers <strong>ZFS</strong>. J'ai opté pour un RAID-Z1, permettant la
+                        perte d'un disque sans perdre de données, offrant un équilibre parfait entre sécurité et espace
+                        disponible.</p>
+                </div>
+                <div class="step-img">
+                    <img src="https://via.placeholder.com/600x350" alt="Interface OS">
+                </div>
+            </div>
+
+            <!-- Étape 3 -->
+            <div class="step-item">
+                <div class="step-text">
+                    <h3>03. Services Déployés</h3>
+                    <p>Grâce à <strong>Docker</strong>, le NAS héberge plusieurs services :</p>
+                    <ul>
+                        <li><strong>Nextcloud :</strong> Pour la synchro des fichiers.</li>
+                        <li><strong>Plex Media Server :</strong> Pour le streaming vidéo.</li>
+                        <li><strong>Pi-hole :</strong> Pour bloquer les publicités sur le réseau.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4 : Conclusion & Résultats -->
+        <section class="results-box">
+            <h2>Résultats finaux</h2>
+            <div class="results-grid">
+                <div class="res-item">
+                    <span class="res-val">110 Mo/s</span>
+                    <p>Vitesse de transfert stable</p>
+                </div>
+                <div class="res-item">
+                    <span class="res-val">6 To</span>
+                    <p>Espace utilisable réel</p>
+                </div>
+                <div class="res-item">
+                    <span class="res-val">25W</span>
+                    <p>Consommation électrique</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Mon Portfolio IT</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
